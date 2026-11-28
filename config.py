@@ -2,11 +2,11 @@
 file_type = ['txt']
 
 # md5
-md5_path = './offline/md5.txt'
+md5_path = './md5.txt'
 
 # chroma
 chroma_name = 'knowledge_base'
-chroma_path = './offline/chroma_db'
+chroma_path = './chroma_db'
 chroma_embedding_model = 'text-embedding-v4'
 
 # splitter
@@ -22,7 +22,7 @@ top_k = 1
 chat_model = 'qwen3.7-max'
 
 # history
-history_path = './online/chat_history'
+history_path = './chat_history'
 
 # session_id
 session_config = {
